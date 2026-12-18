@@ -20,7 +20,7 @@
 
 - 🔭 **Now:** building **OpenTelemetry tooling for Android**, bringing real observability to mobile apps
 - 📱 **Day to day:** Android, Kotlin Multiplatform and iOS
-- 🌐 **On the side:** React + TypeScript web apps
+- 🚀 **On the side:** shipping my own apps on Google Play and the App Store
 - 🏍️ **Off-screen:** bikes. Ask me about rides, mobile performance or observability
 - 🤝 **Open to:** collaborating on OpenTelemetry, KMP and mobile monitoring projects
 
@@ -30,24 +30,29 @@
   <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,swift,java,ts,react,firebase,postgres,sqlite,gradle,git,linux&perline=12" alt="Tech stack" />
 </p>
 
-### 📌 Featured work
+### 📱 My apps
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/open-telemetry/opentelemetry-android">🔭 opentelemetry-android</a></h4>
-      Working on OpenTelemetry for Android: traces, metrics and logs from mobile apps (<a href="https://github.com/ashishvz/opentelemetry-android">my fork</a>).<br/><br/>
-      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-      <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
+    <td width="50%" valign="top" align="center">
+      <img src="https://play-lh.googleusercontent.com/_W9sV1bHeSuM_kOrBrgKjUo2gGIBicBxjbKOWmY8mxR0DQtEJA58jNTWkug7iD9P8yOzpTPaiXKqYWadkSU3mQ=s128-rw" width="72" alt="SeatMila icon" />
+      <h4>SeatMila: Train Chart Vacancy</h4>
+      Vacant berths, seat maps and chart alerts for your train trip.<br/><br/>
+      <a href="https://play.google.com/store/apps/details?id=com.matrex.seatmila"><img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" /></a>
+      <a href="https://apps.apple.com/in/app/seatmila-train-chart-vacancy/id6826511242"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="Download on the App Store" /></a>
     </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/ashishvz/aroha-retreat">🌿 aroha-retreat</a></h4>
-      Website and booking engine for a retreat.<br/><br/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+    <td width="50%" valign="top" align="center">
+      <img src="https://play-lh.googleusercontent.com/FVUUS2OyhZaULYGZo55IxoKQcEmWZhG4CXhtL6gqNvWou7tBrXcDFk77y7i9I02Q9qputEvqo7TkF3jxYeK6wWU=s128-rw" width="72" alt="Pane icon" />
+      <h4>Pane: Liquid Glass Launcher</h4>
+      An Android launcher with real liquid glass, an App Library and home screen widgets.<br/><br/>
+      <a href="https://play.google.com/store/apps/details?id=com.matrex.pane"><img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" /></a>
     </td>
   </tr>
 </table>
+
+### 🔭 Open source
+
+- **[opentelemetry-android](https://github.com/open-telemetry/opentelemetry-android)**: working on OpenTelemetry for Android, bringing traces, metrics and logs to mobile apps ([my fork](https://github.com/ashishvz/opentelemetry-android))
 
 ### 📊 GitHub stats
 
