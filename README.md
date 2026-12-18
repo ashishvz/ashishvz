@@ -10,6 +10,7 @@
   <a href="https://linkedin.com/in/ashishzingade"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/ashishzingade"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://instagram.com/ashishzinngade"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://github.com/ashishzingade"><img src="https://img.shields.io/badge/GitHub-SnapBizz-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub (SnapBizz)" /></a>
 </p>
 
 </div>
