@@ -1,66 +1,61 @@
-# 💫 About Me
-⚡ Building **OpenTelemetry tooling for Android**: observability for mobile apps  
-📱 Working across **Android**, **Kotlin Multiplatform** and **iOS**  
-🌐 Also ship web: **React + TypeScript** (most recently a website and booking engine)  
-💬 Ask me about **bikes, mobile performance, or observability**  
-👯 Open to collaborating on **OpenTelemetry, KMP, and mobile monitoring projects**  
+<div align="center">
+
+# Hi, I'm Ashish 👋
+
+<a href="https://github.com/ashishvz">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=7F52FF&center=true&vCenter=true&width=600&lines=Mobile+Engineer+%C2%B7+Android+%C2%B7+KMP+%C2%B7+iOS;Building+OpenTelemetry+tooling+for+Android;Making+mobile+apps+observable+%F0%9F%94%AD" alt="Typing intro" />
+</a>
+
+<p>
+  <a href="https://linkedin.com/in/ashishzingade"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/ashishzingade"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://instagram.com/ashishzinngade"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
+
+</div>
 
 ---
 
-## 🌐 Socials
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ashishzinngade)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ashishzingade)  
-[![X](https://img.shields.io/badge/X-000000.svg?logo=x&logoColor=white)](https://x.com/ashishzingade)  
+### 🧭 About me
 
----
+- 🔭 **Now:** building **OpenTelemetry tooling for Android**, bringing real observability to mobile apps
+- 📱 **Day to day:** Android, Kotlin Multiplatform and iOS
+- 🌐 **On the side:** React + TypeScript web apps
+- 🏍️ **Off-screen:** bikes. Ask me about rides, mobile performance or observability
+- 🤝 **Open to:** collaborating on OpenTelemetry, KMP and mobile monitoring projects
 
-# 💻 Tech Stack
-**Mobile:**  
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin_Multiplatform-7F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4.svg?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138.svg?style=for-the-badge&logo=swift&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000.svg?style=for-the-badge&logo=apple&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+### 🛠️ Tech stack
 
-**Observability:**  
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000.svg?style=for-the-badge&logo=opentelemetry&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5.svg?style=for-the-badge&logo=firebase&logoColor=FFCA28)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,swift,java,ts,react,firebase,postgres,sqlite,gradle,git,linux&perline=12" alt="Tech stack" />
+</p>
 
-**Web:**  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A.svg?style=for-the-badge&logo=react&logoColor=61DAFB)
+### 📌 Featured work
 
-**Data & Tools:**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=gradle&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/open-telemetry/opentelemetry-android">🔭 opentelemetry-android</a></h4>
+      Working on OpenTelemetry for Android: traces, metrics and logs from mobile apps (<a href="https://github.com/ashishvz/opentelemetry-android">my fork</a>).<br/><br/>
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/ashishvz/aroha-retreat">🌿 aroha-retreat</a></h4>
+      Website and booking engine for a retreat.<br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+    </td>
+  </tr>
+</table>
 
----
+### 📊 GitHub stats
 
-# 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=ashishvz&theme=dark&hide_border=false&include_all_commits=true&count_private=true)  
-![](https://github-readme-streak-stats.herokuapp.com/?user=ashishvz&theme=dark&hide_border=false)  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ashishvz&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ashishvz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashishvz&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
 
----
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ashishvz&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
----
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ashishvz&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-
-[![](https://visitcount.itsvg.in/api?id=ashishvz&icon=4&color=2)](https://visitcount.itsvg.in)
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ashishvz&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
